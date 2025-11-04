@@ -9,6 +9,7 @@
         <h1 class="text-3xl font-bold mb-6">People by Weight Class</h1>
 
         @foreach ($data as $item)
+            {{ dd($item) }}
             <div class="mb-8 border rounded-lg shadow p-4">
                 <h2 class="text-xl font-semibold mb-2">
                     {{ $item['weight_class']->className->name }}
@@ -39,7 +40,7 @@
                                     <td class="px-4 py-2">{{ $person->age }}</td>
                                     <td class="px-4 py-2">{{ $person->weight }}</td>
                                     <td class="px-4 py-2">{{ $person->height }}</td>
-                                    <td class="px-4 py-2">{{ $person->belt_rank }}</td>
+                                    <td class="px-4 py-2">{{ $person->belt->name }}</td>
                                     <td class="px-4 py-2">{{ $person->school_name }}</td>
                                 </tr>
                             @endforeach

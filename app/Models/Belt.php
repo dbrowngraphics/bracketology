@@ -13,4 +13,9 @@ class Belt extends Model
     {
         return $this->hasMany(TournamentRegistration::class, 'belt_id');
     }
+
+    public function beltGroup()
+    {
+        return $this->belongsToMany(BeltGroup::class, 'belt_group_belts');
+    }
 }
